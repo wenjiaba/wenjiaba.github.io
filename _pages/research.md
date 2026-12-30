@@ -45,8 +45,6 @@ Advances in Artificial Intelligence have spawned new classes of electronic agent
 
 Poisson Limits of Bernoulli Bandits [[arxiv]](https://arxiv.org/abs/2612.47167)
 -----
-*in preparation*
-
 (with [Lin Fan](https://linfanf.github.io), [J. Michael Harrison](https://www.gsb.stanford.edu/faculty-research/faculty/j-michael-harrison), and [Peter W. Glynn](https://web.stanford.edu/~glynn/))
 
 <details><summary>Abstract</summary><blockquote>
